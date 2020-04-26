@@ -1,4 +1,4 @@
 Welcome to the UHM Cyber Defense wiki!
 
-[[https://github.com/UHM-Cyber-Defense/UHMCyberDefense/Wiki Images//img/UHMCDNMainMenu.png|alt=test]]
+[[https://github.com/UHM-Cyber-Defense/UHMCyberDefense/blob/master/Wiki%20Images/UHMCDNDMainMenu.png|alt=Here is a screenshot of our application's home page.]]
 
