@@ -1,3 +1,4 @@
-Welcome to the UHMCyberDefense wiki!
-Here is the homescreen of our CyberDefense game:
+Welcome to the UHM Cyber Defense wiki!
+
+[[https://github.com/UHM-Cyber-Defense/UHMCyberDefense/Wiki Images//img/UHMCDNMainMenu.png|alt=test]]
 
