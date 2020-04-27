@@ -27,7 +27,7 @@ Type in your login information and click 'Enter'. You are now ready to destroy s
 
 MIT License
 
-Copyright (c) [2020] [UHMCyberDefense]
+Copyright (c) [2020] [Michael Boyle, Kenneth Yamaguchi-Townsend, Joshua Ducey, Pauline Wu]
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
