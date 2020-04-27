@@ -11,3 +11,4 @@
 * kyamaguc@hawaii.edu
 * ducey@hawaii.edu
 * peihanwu@hawaii.edu
+* UHMCyberDefense@gmail.com
