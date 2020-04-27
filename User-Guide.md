@@ -2,6 +2,10 @@
 
 Download the installer, UHMCD_Setup.exe. Run the installer. Follow the directions.
 
+### Mac Installation Guide
+
+Download and double click on Network.Defender.dmg and move Network Defender.app into your Applications folder. 
+
 ### Getting Started
 
 [[https://github.com/UHM-Cyber-Defense/UHMCyberDefense/blob/master/Wiki%20Images/MainMenu.png|alt=Main menu.]] 
