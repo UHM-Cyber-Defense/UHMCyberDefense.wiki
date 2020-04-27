@@ -23,6 +23,13 @@ Type in your login information and click 'Enter'. You are now ready to destroy s
 
 ### Security notes, caveats and disclaimers
 
+* All user passwords are stored and compared using an SHA-256 cryptographic hash algorithm.
+
+* We are unfortunately unable to prevent someone from finding the list of usernames and the unsalted hashes.
+
+* Do not create profiles with personally identifiable information.
+
+
 ### License
 
 MIT License
