@@ -1,4 +1,4 @@
-Welcome to the UHM Cyber Defense wiki!
+### Welcome to the UHM Cyber Defense wiki!
 
 [[https://github.com/UHM-Cyber-Defense/UHMCyberDefense/blob/master/Wiki%20Images/UHMCDG.png|alt=Screenshot of gameplay.]]
 
