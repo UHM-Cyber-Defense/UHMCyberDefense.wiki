@@ -1,5 +1,7 @@
 ### Windows Installation Guide
 
+Download the installer, UHMCD_Setup.exe. Run the installer. Follow the directions.
+
 ### Getting Started
 
 [[https://github.com/UHM-Cyber-Defense/UHMCyberDefense/blob/master/Wiki%20Images/MainMenu.png|alt=Main menu.]] 
