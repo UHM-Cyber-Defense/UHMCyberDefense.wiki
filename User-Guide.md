@@ -14,7 +14,7 @@ Enter a user name and password! Remember to practice good password hygiene. We r
 
 Type in your login information and click 'Enter'. You are now ready to destroy some enemy tanks! Good luck out there and we hope to see your name on the scoreboard.
 
-### Controls
+### How2Play
 
 * Fire Weapon - Left Mouse Button
 * Move Left - A
